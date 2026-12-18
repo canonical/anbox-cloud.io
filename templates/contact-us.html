@@ -100,6 +100,16 @@
               </li>
             </ul>
             <ul class="p-list">
+              {# These are honey pot fields to catch bots #}
+              <li class="u-off-screen" aria-hidden="true">
+                <label class="website" for="website">Website:</label>
+                <input name="website" type="text" class="website" autocomplete="off" value="" id="website" tabindex="-1" />
+              </li>
+              <li class="u-off-screen" aria-hidden="true">
+                <label class="name" for="name">Name:</label>
+                <input name="name" type="text" class="name" autocomplete="off" value="" id="name" tabindex="-1" />
+              </li>
+              {# End of honey pots #}
               <li class="p-list__item">
                 <button type="submit" class="p-button--positive">Let's discuss</button>
               </li>
